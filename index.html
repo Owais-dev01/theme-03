@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Muheet Ahmed - Portfolio</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <div class="nav-container">
+            <div class="logo">JD</div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#portfolio">Portfolio</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <button class="menu-toggle" id="menuToggle">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </button>
+        </div>
+    </nav>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hi, I'm Muheet Ahmed</h1>
+            <p>Full Stack Developer | UI/UX Designer | Creative Problem Solver
+            </p>
+            <div class="cta-buttons">
+                <button class="btn btn-primary bannerBtn" onclick="document.getElementById('contact').scrollIntoView({ behavior: 'smooth' })">Get
+                        In Touch</button>
+            </div>
+        </div>
+    </section>
+    <section class="about" id="about">
+        <div class="container">
+            <div class="section-title">
+                <h2>About Me</h2>
+                <p>Let me tell you more about myself and what I can do</p>
+            </div>
+            <div class="about-content">
+                <div class="about-text">
+                    <h3>Who I Am</h3>
+                    <p>I'm a passionate full-stack developer with 5+ years of experience in creating stunning, interactive web experiences. I love turning ideas into beautiful, functional digital products.</p>
+                    <p>My journey in tech started with a curiosity about how things work. Now, I specialize in modern web technologies and creating user-centric solutions that make an impact.</p>
+                    <h3 style="margin-top: 2rem;">My Skills</h3>
+                    <div class="skills">
+                        <div class="skill-badge">HTML5</div>
+                        <div class="skill-badge">CSS3</div>
+                        <div class="skill-badge">JavaScript</div>
+                        <div class="skill-badge">React</div>
+                        <div class="skill-badge">Node.js</div>
+                        <div class="skill-badge">MongoDB</div>
+                        <div class="skill-badge">UI Design</div>
+                        <div class="skill-badge">Figma</div>
+                    </div>
+                </div>
+                <div class="about-image">
+                    <img src="https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=500&h=500&fit=crop" alt="Developer Workspace">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="portfolio" id="portfolio">
+        <div class="container">
+            <div class="section-title">
+                <h2>My Projects</h2>
+                <p>Showcase of my recent works and achievements</p>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-rocket"></i></div>
+                    <h3>E-Commerce Platform</h3>
+                    <p>Built a full-stack e-commerce solution with React, Node.js, and MongoDB. Features include cart management, payment integration, and admin dashboard.
+                    </p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-palette"></i></div>
+                    <h3>Design System</h3>
+                    <p>Created a comprehensive design system with reusable components, typography guidelines, and color schemes for enterprise applications.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-mobile-alt"></i></div>
+                    <h3>Mobile App</h3>
+                    <p>Developed a cross-platform mobile application using React Native for both iOS and Android with offline-first capabilities.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-chart-bar"></i></div>
+                    <h3>Analytics Dashboard</h3>
+                    <p>Designed and developed an interactive analytics dashboard with real-time data visualization and advanced filtering options.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-shield-alt"></i></div>
+                    <h3>Security Platform</h3>
+                    <p>Built a secure authentication system with JWT tokens, OAuth integration, and comprehensive security audit logging features.</p>
+                </div>
+                <div class="card">
+                    <div class="card-icon"><i class="fas fa-globe"></i></div>
+                    <h3>Social Network</h3>
+                    <p>Created a social platform with user profiles, messaging system, real-time notifications, and media sharing capabilities.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="slider-section" id="testimonials">
+        <div class="container">
+            <div class="section-title">
+                <h2>What Clients Say</h2>
+                <p>Testimonials from happy clients and collaborators</p>
+            </div>
+            <div class="slider-container">
+                <div class="slider" id="slider">
+                    <div class="slide">
+                        <div class="slide-badge">Client</div>
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="Client 1">
+                        <h3>Sarah Johnson</h3>
+                        <p>CEO at TechStart</p>
+                        <p class="slide-text">"John transformed our entire web presence. His attention to detail and creative solutions exceeded our expectations!"</p>
+                        <div class="slide-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-badge">Client</div>
+                        <img src="https://images.unsplash.com/photo-1494790108377-be9c29b29330?w=150&h=150&fit=crop" alt="Client 2">
+                        <h3>Mike Chen</h3>
+                        <p>Founder at StartupHub</p>
+                        <p class="slide-text">"Working with John was amazing. He's a true professional who delivers on time and goes above and beyond!"</p>
+                        <div class="slide-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <div class="slide">
+                        <div class="slide-badge">Client</div>
+                        <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?w=150&h=150&fit=crop" alt="Client 3">
+                        <h3>Emily Rodriguez</h3>
+                        <p>Marketing Director at Digital Co</p>
+                        <p class="slide-text">"John's design skills are exceptional. He created a platform that increased our conversion rate by 40%!"</p>
+                        <div class="slide-rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                </div>
+                <!-- <div class="slider-dots" id="dotsContainer"></div> -->
+                <div class="slider-controls">
+                    <button class="slider-btn" id="prevBtn" onclick="prevSlide()"><i
+                                class="fas fa-chevron-left"></i></button>
+                    <button class="slider-btn" id="nextBtn" onclick="nextSlide()"><i
+                                class="fas fa-chevron-right"></i></button>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="contact" id="contact">
+        <div class="container">
+            <div class="section-title">
+                <h2>Get In Touch</h2>
+                <p>Have a project in mind? Let's talk about it</p>
+            </div>
+            <div class="contact-content">
+                <div class="contact-info">
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-envelope"></i></div>
+                        <div>
+                            <h3>Email</h3>
+                            <p>muheet@gmail.com</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-phone"></i></div>
+                        <div>
+                            <h3>Phone</h3>
+                            <p>+123 456 7890</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-map-marker-alt"></i></div>
+                        <div>
+                            <h3>Location</h3>
+                            <p>Karachi, Pakistan</p>
+                        </div>
+                    </div>
+                    <div class="contact-item">
+                        <div class="contact-icon"><i class="fas fa-clock"></i></div>
+                        <div>
+                            <h3>Working Hours</h3>
+                            <p>Mon - Fri: 9:00 AM - 6:00 PM</p>
+                        </div>
+                    </div>
+                </div>
+                <form class="contact-form" id="contactForm">
+                    <div class="form-group">
+                        <label for="name">Full Name *</label>
+                        <input type="text" id="name" name="name" placeholder="Enter your full name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email Address *</label>
+                        <input type="email" id="email" name="email" placeholder="Enter your email" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone Number</label>
+                        <input type="tel" id="phone" name="phone" placeholder="Enter your phone number">
+                    </div>
+                    <div class="form-group">
+                        <label for="subject">Subject *</label>
+                        <input type="text" id="subject" name="subject" placeholder="What's this about?" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message *</label>
+                        <textarea id="message" name="message" placeholder="Tell me more about your project..." required></textarea>
+                    </div>
+                    <div class="form-message" id="formMessage"></div>
+                    <button type="submit" class="submit-btn">Send
+                            Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <!-- <div class="social-links">
+            <a href="#" title="Twitter">𝕏</a>
+            <a href="#" title="LinkedIn">in</a>
+            <a href="#" title="GitHub">⚙</a>
+            <a href="#" title="Instagram">📷</a>
+            <a href="#" title="CodePen">◐</a>
+        </div> -->
+        <p>&copy; 2024 Muheet Ahmed. All rights reserved. | Built with using HTML, CSS & JavaScript</p>
+    </footer>
+    <button class="scroll-to-top" id="scrollToTop" onclick="scrollToTop()">↑</button>
+    <script src="app.js"></script>
+</body>
+
+</html>
